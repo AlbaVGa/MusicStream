@@ -1,7 +1,10 @@
 
-<h1 align="center">🎵 MusicStream🎵</h1>
+<p align="center">
+  <img src="./imagen_proyecto_musicstream_readme.jpeg" width="300"/>
+</p>
 
-![PORTADA](./imagen_proyecto_musicstream_readme.jpeg)
+<h1 align="center">🎶 MusicStream Festival 🎶</h1>
+
 
 # 🎯 Objetivo Proyecto:
 
