@@ -8,13 +8,14 @@
 
 # 🎯 Objetivo Proyecto:
 
-El propósito de este proyecto es analizar la popularidad musical entre los años 2000 y 2024 utilizando datos extraídos de las APIs de Spotify y  last.fm. A través de la recopilación de información sobre canciones, álbumes, géneros y artistas, se busca identificar patrones de consumo musical y tendencias emergentes que permitan comprender mejor la evolución de los gustos musicales a lo largo de los años.
+El propósito de este proyecto es analizar la popularidad musical entre los años 2000 y 2024 utilizando datos extraídos de las APIs de Spotify y last.fm.
+A través de la recopilación de información sobre canciones, álbumes, géneros y artistas, se busca identificar patrones de consumo musical y tendencias emergentes que permitan comprender mejor la evolución de los gustos musicales a lo largo de los años.
 
 # 🛠️ Herramientas Utilizadas:
 
   - APIs Spotify y last.fm como fuente de información:
-        [Last.fm API](https://www.last.fm/es/api)
-        [Spotify Web API](https://developer.spotify.com/documentation/web-api)
+        - [Last.fm API](https://www.last.fm/es/api)
+        - [Spotify Web API](https://developer.spotify.com/documentation/web-api)
     Se utilizó la librería `requests` para realizar llamadas HTTP y almacenar los resultados en formato `.csv`.
   - Python para la extración, limpieza y transformación de los datos.
   - SQL para el diseño de la base de datos y la realización de consultas.
